@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Italian with Sofia</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="apple-mobile-web-app-title" content="Sofia">
+<meta name="theme-color" content="#FFFFFF">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+html,body{height:100%}
+body{margin:0;overflow:hidden;background:#fff;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;color-scheme:light}
+#root{display:flex;height:100%;flex:1}
+#wait{position:fixed;inset:0;display:grid;place-items:center;font-size:18px;color:#221F1B;background:#fff}
+</style>
+</head>
+<body>
+<div id="root"></div>
+<div id="wait">Opening your lessons</div>
+<script>
+new MutationObserver(function(m,o){if(document.getElementById('root').childElementCount){document.getElementById('wait').remove();o.disconnect()}}).observe(document.getElementById('root'),{childList:true});
+</script>
+<script src="app.js"></script>
+</body>
+</html>
