@@ -15,11 +15,12 @@ body{margin:0;overflow:hidden;background:#fff;font-family:-apple-system,BlinkMac
 </style>
 </head>
 <body>
+<script>window.SOFIA_AUDIO="audio/"</script>
 <div id="root"></div>
 <div id="wait">Opening your lessons</div>
 <script>
 new MutationObserver(function(m,o){if(document.getElementById('root').childElementCount){document.getElementById('wait').remove();o.disconnect()}}).observe(document.getElementById('root'),{childList:true});
 </script>
-<script src="app.js?v=1797521714"></script>
+<script src="app.js?v=1797524958"></script>
 </body>
 </html>
